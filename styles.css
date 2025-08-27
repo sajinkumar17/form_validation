@@ -1,0 +1,115 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    
+}
+span{
+    font-style: italic;
+}
+.mainContainer{
+    width: 100vw;
+    display: flex;
+}
+.odin{
+    width: 50%;
+    background-image: url("./photos/halie-west-25xggax4bSA-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "UnifrakturMaguntia", cursive;
+    background-color: hsl(0, 0%, 0%, 0.35);
+    margin-top: 33vh;
+    padding-bottom: 20px;
+    height: 120px;
+}
+.container img{
+    height: 90px;
+    margin-top: 20px;
+}
+.container h1{
+    margin-top: 80px;
+    font-size: 4em;
+}
+.photo{
+    margin-top: 45vh;
+    text-align: center;
+}
+
+.sign-up{
+    width: 100%;
+    height: 100vh;
+    background-color: hsla(0, 0%, 50%, 0.05);
+
+}
+form{
+    font-family: "Delius", cursive;
+    margin-bottom: 0;
+}
+.head{
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 10vh;
+    margin-bottom: 50px;
+    padding: 0em 2em;
+
+}
+.inform-div{
+    background-color: white;
+    padding-left: 3em;
+    padding-top: 1em;
+    padding-bottom: 4em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.column{
+    display: flex;
+    padding-left: 1em;
+    gap: 100px;
+}
+.information{
+    padding: 5px;
+}
+label{
+    font-size: 1em;
+    font-weight: bold;
+}
+input{
+    padding: 0.3em 1em;
+    width: 200px;
+    margin-top: 2px;
+}
+input:invalid{
+            box-shadow: 0 0 5px 1px red;
+        }
+input:focus:invalid{
+            box-shadow: none;
+        }
+.btn{
+    margin-top: 50px;
+    padding: 0em 3em;
+}
+button{
+    padding: 0.3em 1em;
+    font-family: "Delius", cursive;
+    background-color: rgba(0, 128, 0, 0.705);
+    color: white;
+    border: none;
+    border-radius: 0.3em;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+.bottompara{
+    padding: 0em 2em;
+    font-weight: bold;
+    font-size: 16px;
+}
+a{
+   text-decoration: none;
+   color: rgba(0, 128, 0, 0.705);
+}
